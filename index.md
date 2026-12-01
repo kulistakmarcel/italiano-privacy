@@ -4,8 +4,7 @@ layout: default
 
 # Zásady ochrany osobních údajů — Italiano
 
-
-**Účinné od:** 1. 12. 2026 (předchozí verze 24. 10. 2026)
+**Účinné od:** 1. 12. 2026, doplněno o přihlášení účtem a přístupy od organizací (předchozí verze 24. 10. 2026)
 **Provozovatel (správce údajů):** Marcel Kulišťák
 **Kontakt:** italiano.vibe.app@gmail.com
 
@@ -31,8 +30,23 @@ používání posílá jen tehdy, když ji sám povolíš (sekce 2).
   (online / jen z telefonu), jazyk rozhraní a rod, ve kterém tě aplikace oslovuje
   (mužský, ženský, nebo neutrální — volba je na tobě).
 - **Anonymní identifikátor** — aplikace se k cloudu přihlašuje anonymně (Firebase
-  Anonymous Auth). Tento identifikátor je náhodný a **není** navázán na e-mail,
-  telefonní číslo ani jméno.
+  Anonymous Auth). Tento identifikátor je náhodný a dokud se nepřihlásíš účtem
+  (další bod), **není** navázán na e-mail, telefonní číslo ani jméno.
+- **Účet Google nebo Apple (jen když se přihlásíš)** — přihlášení je dobrovolné
+  (Nastavení → Účet) a slouží k tomu, abys měl postup i v jiném telefonu. Tvůj
+  anonymní identifikátor se tím propojí s účtem a uloží se k němu **e-mail**
+  a **identifikátor účtu** u Googlu nebo Applu. Google k tomu předává i **jméno
+  a odkaz na profilový obrázek** účtu; uloží se u účtu, ale aplikace je nepoužívá
+  ani nezobrazuje. U přihlášení přes Apple si můžeš zvolit **skrytí e-mailu** —
+  pak dostaneme jen náhradní adresu od Applu. Pokud se přihlásíš v telefonu, který
+  už má vlastní postup, a účet má postup jiný, uloží se ten, který nevybereš, jako
+  **záloha** u tvého účtu, abys o něj nepřišel.
+- **Přístup od školy nebo kurzu** — pokud ti přístup (například licenci zdarma)
+  zařizuje tvoje škola, kurz nebo jiná organizace, předá nám **e-mail**, který jsi
+  jí sám nahlásil. Uložíme k němu název organizace, druh přístupu (licence nebo
+  sleva, student nebo lektor) a dobu platnosti. Jména ani jiné údaje od organizací
+  nechceme. Aplikace si přečte jen záznam ke svému přihlášenému e-mailu a uloží si
+  ho v telefonu, aby přístup ukázala i bez internetu.
 - **Technické údaje nezbytné pro zabezpečení** — při komunikaci se serverem se
   zpracovává **IP adresa** tvého zařízení a **ověřovací tokeny** (Firebase App
   Check, na Androidu přes Play Integrity, na iPhonu přes App Attest). Slouží
@@ -56,7 +70,8 @@ používání posílá jen tehdy, když ji sám povolíš (sekce 2).
   jsi, se neposílá nic. Slouží jen k tomu, abychom postavy naučili rozumět víc
   větám. Souhlas můžeš kdykoli odvolat v Nastavení.
 
-**Nezpracováváme** e-mail, telefonní číslo, polohu, kontakty ani platební údaje.
+**E-mail zpracováváme jen u přihlášených účtů a u přístupů od organizací.**
+**Nezpracováváme** telefonní číslo, polohu, kontakty ani platební údaje.
 
 *(Až aplikace zavede placené předplatné, zásady se rozšíří o údaje související
 s platbou, které zpracovává obchod Google Play / App Store.)*
@@ -94,22 +109,30 @@ Google — <https://policies.google.com/privacy>, Apple — <https://www.apple.c
 | Ověřovací tokeny a IP adresa | aby se k datům nedostal někdo, kdo nepoužívá naši aplikaci | **čl. 6 odst. 1 písm. f)** — oprávněný zájem na zabezpečení služby proti zneužití a neoprávněnému přístupu |
 | Anonymní statistika používání | abychom věděli, které části aplikace lidi používají a dokončují, a mohli ji zlepšovat | **čl. 6 odst. 1 písm. a)** — souhlas (okno při spuštění, odvolání v Nastavení) |
 | Věty, kterým obsluha nerozuměla | abychom postavy v Situacích naučili rozumět víc větám | **čl. 6 odst. 1 písm. a)** — souhlas (okno před prvním rozhovorem na úrovni Místní, odvolání v Nastavení) |
+| Přihlášení účtem Google nebo Apple | abys měl postup i v jiném telefonu a po výměně telefonu si ho načetl | **čl. 6 odst. 1 písm. b)** — plnění smlouvy (služba, o kterou žádáš tím, že se přihlásíš) |
+| Záznam přístupu od organizace | abychom ti mohli přidělit přístup, o který jsi požádal přes svou školu nebo kurz | **čl. 6 odst. 1 písm. b)** — plnění smlouvy (přístup, o který žádáš nahlášením e-mailu své organizaci) |
 
 ## 5. Kde jsou údaje uložené
 
 - **Na tvém zařízení** — primární úložiště.
 - **V cloudu** přes službu **Google Firebase (Cloud Firestore)**, v regionu
-  **`eur3` (Evropská unie)** — záloha postupu pod anonymním identifikátorem.
-- **Firebase Authentication** (anonymní přihlášení) běží na infrastruktuře Google
-  ve **Spojených státech** — viz sekce 7.
+  **`eur3` (Evropská unie)** — záloha postupu pod identifikátorem (anonymním,
+  nebo propojeným s účtem) a záznamy přístupů od organizací.
+- **Firebase Authentication** (anonymní přihlášení a u přihlášených e-mail
+  a údaje účtu Google nebo Apple) běží na infrastruktuře Google ve **Spojených
+  státech** — viz sekce 7.
+- **Seznamy od organizací** (soubory s e-maily, ze kterých se zakládají záznamy
+  přístupů) jsou uložené jen u provozovatele, mimo aplikaci a mimo cloud.
 
 ## 6. Příjemci / zpracovatelé (třetí strany)
 
 - **Google (Firebase)** — Cloud Firestore (databáze), Firebase Authentication
-  (anonymní přihlášení), Firebase App Check (ochrana proti zneužití aplikace),
-  Google Analytics for Firebase (anonymní statistika, jen se souhlasem); věty, kterým
-  obsluha nerozuměla, jsou v Cloud Firestore (jen se souhlasem).
-  <https://policies.google.com/privacy>
+  (anonymní přihlášení a přihlášení účtem), Firebase App Check (ochrana proti
+  zneužití aplikace), Google Analytics for Firebase (anonymní statistika, jen se
+  souhlasem); věty, kterým obsluha nerozuměla, jsou v Cloud Firestore (jen se
+  souhlasem). <https://policies.google.com/privacy>
+- **Google, resp. Apple (přihlášení účtem)** — když se přihlásíš, ověří tvůj účet
+  a předají aplikaci údaje uvedené v sekci 2. Apple: <https://www.apple.com/legal/privacy/>
 - **Google, resp. Apple (rozpoznávání řeči)** — podle platformy a tvého nastavení;
   viz sekce 3.
 
@@ -126,9 +149,10 @@ Cloud Firestore v **Evropské unii** a při běžném provozu EU neopouštějí.
 
 K předání do **Spojených států** ale dochází u těchto částí služby:
 
-- **Firebase Authentication** — služba, která vydává tvůj anonymní identifikátor,
-  **neumožňuje volbu regionu** (na rozdíl od databáze). Nemůžeme proto zaručit,
-  že se údaje spojené s přihlášením (identifikátor, IP adresa) zpracovávají
+- **Firebase Authentication** — služba, která vydává tvůj anonymní identifikátor
+  a u přihlášených uchovává e-mail a údaje účtu, **neumožňuje volbu regionu** (na
+  rozdíl od databáze). Nemůžeme proto zaručit, že se údaje spojené s přihlášením
+  (identifikátor, IP adresa, u přihlášených i e-mail a údaje účtu) zpracovávají
   v EU, a je nutné počítat s jejich předáním do USA. Týká se to každého
   spuštění aplikace, ne jen výjimečných situací.
 - **Firebase App Check** — ověřovací tokeny.
@@ -160,19 +184,32 @@ nedokážeme je dohledat ani smazat jednotlivě. Odvoláním souhlasu nebo smaz�
 účtu se v telefonu smaže identifikátor statistiky a další události se už
 neposílají.
 
-**Smazání v aplikaci:** záložka **Profil → „Smazat účet a data"**. Nevratně se
-odstraní lokální data, dokument s tvým postupem v cloudové databázi i anonymní
-účet. Data se mažou jako první — kdyby se to nepodařilo, aplikace to oznámí a nic
-nesmaže ani lokálně, aby nevznikl stav „lokálně smazáno, v cloudu zůstalo".
+**Výjimka — záznam přístupu od organizace:** platí do data, které určila
+organizace. Smažeme ho, když tě organizace ze svého seznamu vyřadí, nejpozději
+**12 měsíců po skončení platnosti**, nebo dřív na tvou žádost. Smazáním účtu
+v aplikaci se tenhle záznam nesmaže (patří k seznamu organizace); napiš nám
+a smažeme ho.
+
+**Smazání v aplikaci:** záložka **Profil → „Smazat účet a data"**, u přihlášených
+také **Profil → Nastavení → Účet → „Smazat účet a data"**. Nevratně se odstraní
+lokální data, dokument s tvým postupem v cloudové databázi, záloha postupu
+z přihlášení i účet (anonymní nebo účet Google či Apple). U přihlášeného účtu tě
+aplikace před smazáním požádá o nové přihlášení, aby účet nesmazal nikdo jiný,
+a u účtu Apple zruší i propojení aplikace s tvým Apple ID. Data se mažou jako
+první — kdyby se to nepodařilo, aplikace to oznámí a nic nesmaže ani lokálně, aby
+nevznikl stav „lokálně smazáno, v cloudu zůstalo".
+
+**Odhlášení** (Nastavení → Účet → „Odhlásit se") účet ani postup nemaže; postup
+zůstane uložený u účtu a po novém přihlášení se načte.
 
 **Pozor:** samotné odinstalování aplikace cloudová data nesmaže. Pokud chceš mít
 jistotu, použij nejdřív „Smazat účet a data".
 
 **Smazání na žádost:** pokud už aplikaci nemáš nainstalovanou nebo se ti mazání
 nepodařilo, napiš na **italiano.vibe.app@gmail.com** a data smažeme. Vyřídíme to
-nejpozději do 30 dnů. Bez identifikátoru zařízení nedokážeme tvá data v databázi
-dohledat, proto do žádosti prosím uveď, kdy a na jakém zařízení jsi aplikaci
-používal.
+nejpozději do 30 dnů. Pokud ses přihlásil účtem, stačí uvést jeho e-mail. Bez
+přihlášení nedokážeme tvá data v databázi dohledat, proto do žádosti prosím uveď,
+kdy a na jakém zařízení jsi aplikaci používal.
 
 ## 9. Tvoje práva (GDPR)
 
@@ -208,7 +245,8 @@ uděluje jeho zákonný zástupce.
 
 - **Firebase App Check** — ověřuje, že požadavky posílá pravá aplikace.
 - **Pravidla Firestore vázaná na vlastníka dat** — nikdo se nedostane k datům
-  někoho jiného.
+  někoho jiného. Záznam přístupu si přečte jen přihlášený účet se stejným
+  ověřeným e-mailem a seznam přístupů z aplikace vypsat nejde.
 - **Šifrování přenosu (HTTPS) i úložiště** — zajišťuje Google.
 
 ## 13. Změny zásad
