@@ -4,7 +4,8 @@ layout: default
 
 # Zásady ochrany osobních údajů — Italiano
 
-**Účinné od:** 24. 10. 2026 (předchozí verze 25. 8. 2026)
+
+**Účinné od:** 1. 12. 2026 (předchozí verze 24. 10. 2026)
 **Provozovatel (správce údajů):** Marcel Kulišťák
 **Kontakt:** italiano.vibe.app@gmail.com
 
@@ -46,6 +47,15 @@ používání posílá jen tehdy, když ji sám povolíš (sekce 2).
   zařízení (model, verze systému a aplikace, země odvozená z IP) a náhodný
   identifikátor instalace. Souhlas můžeš kdykoli odvolat v Nastavení.
 
+- **Věty, kterým obsluha nerozuměla (jen se souhlasem)** — když to povolíš (okno na
+  začátku prvního rozhovoru na úrovni Místní, nebo Nastavení → Soukromí a data),
+  aplikace po rozhovoru v Situacích pošle větu, které postava nerozuměla: text
+  tak, jak ho rozpoznal telefon nebo jak jsi ho napsal, místo, misi, otázku
+  postavy a verzi aplikace. **Neposílá se zvuk, jméno profilu ani identifikátor**
+  — záznam se s tebou nedá spojit. Z rozhovoru, ve kterém říkáš své jméno a odkud
+  jsi, se neposílá nic. Slouží jen k tomu, abychom postavy naučili rozumět víc
+  větám. Souhlas můžeš kdykoli odvolat v Nastavení.
+
 **Nezpracováváme** e-mail, telefonní číslo, polohu, kontakty ani platební údaje.
 
 *(Až aplikace zavede placené předplatné, zásady se rozšíří o údaje související
@@ -83,6 +93,7 @@ Google — <https://policies.google.com/privacy>, Apple — <https://www.apple.c
 | Zpracování hlasu | abychom mohli vyhodnotit tvou výslovnost | **čl. 6 odst. 1 písm. a)** — souhlas, který dáváš podržením tlačítka a systémovým povolením mikrofonu |
 | Ověřovací tokeny a IP adresa | aby se k datům nedostal někdo, kdo nepoužívá naši aplikaci | **čl. 6 odst. 1 písm. f)** — oprávněný zájem na zabezpečení služby proti zneužití a neoprávněnému přístupu |
 | Anonymní statistika používání | abychom věděli, které části aplikace lidi používají a dokončují, a mohli ji zlepšovat | **čl. 6 odst. 1 písm. a)** — souhlas (okno při spuštění, odvolání v Nastavení) |
+| Věty, kterým obsluha nerozuměla | abychom postavy v Situacích naučili rozumět víc větám | **čl. 6 odst. 1 písm. a)** — souhlas (okno před prvním rozhovorem na úrovni Místní, odvolání v Nastavení) |
 
 ## 5. Kde jsou údaje uložené
 
@@ -96,7 +107,8 @@ Google — <https://policies.google.com/privacy>, Apple — <https://www.apple.c
 
 - **Google (Firebase)** — Cloud Firestore (databáze), Firebase Authentication
   (anonymní přihlášení), Firebase App Check (ochrana proti zneužití aplikace),
-  Google Analytics for Firebase (anonymní statistika, jen se souhlasem).
+  Google Analytics for Firebase (anonymní statistika, jen se souhlasem); věty, kterým
+  obsluha nerozuměla, jsou v Cloud Firestore (jen se souhlasem).
   <https://policies.google.com/privacy>
 - **Google, resp. Apple (rozpoznávání řeči)** — podle platformy a tvého nastavení;
   viz sekce 3.
@@ -137,6 +149,10 @@ uplatňuje **standardní smluvní doložky** schválené Evropskou komisí. Podr
 Údaje uchováváme, **dokud je sám nesmažeš**. Nemáme nastavené automatické mazání
 neaktivních účtů — aplikace tedy tvůj postup nedrží po nějakou pevnou lhůtu, ale
 ani ho sama od sebe nezahodí.
+
+**Výjimka — věty, kterým obsluha nerozuměla:** po zpracování je mažeme, nejpozději
+po **12 měsících**. Nejsou spojené s tvým profilem, proto je nedokážeme dohledat ani
+smazat jednotlivě; odvoláním souhlasu se další věty přestanou posílat.
 
 **Výjimka — anonymní statistika:** události v Google Analytics se mažou
 automaticky, nejpozději po **14 měsících**. Protože nejsou spojené s tvým profilem,
