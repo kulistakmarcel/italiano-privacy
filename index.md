@@ -4,7 +4,7 @@ layout: default
 
 # Zásady ochrany osobních údajů — Italiano
 
-**Účinné od:** 1. 12. 2026, doplněno o přihlášení účtem a přístupy od organizací (předchozí verze 24. 10. 2026)
+**Účinné od:** 16. 12. 2026, oddíl 11: aplikace je určena všem od 13 let (předchozí verze 1. 12. 2026)
 **Provozovatel (správce údajů):** Marcel Kulišťák
 **Kontakt:** italiano.vibe.app@gmail.com
 
@@ -232,14 +232,15 @@ Aplikace **neprovádí automatizované rozhodování ani profilování** ve smys
 čl. 22 GDPR. Vyhodnocení odpovědí a doporučení, co procvičovat, slouží výhradně
 k výuce a nemá pro tebe žádné právní ani obdobně významné účinky.
 
-## 11. Děti
+## 11. Děti a mladiství
 
-Aplikace je určena **obecnému publiku od 15 let**. Tato hranice vychází z českého
-adaptačního zákona ke GDPR (zákon č. 110/2019 Sb.), podle kterého může dítě udělit
-souhlas se zpracováním svých údajů u služeb informační společnosti **od 15 let**.
+Aplikace je určena **všem od 13 let**. Podle českého adaptačního zákona ke GDPR
+(zákon č. 110/2019 Sb.) může dítě samo udělit souhlas se zpracováním svých údajů
+**až od 15 let**. U mladších dává souhlas rodič nebo jiný zákonný zástupce.
 
-Pokud aplikaci používá mladší dítě, souhlas — zejména s použitím mikrofonu —
-uděluje jeho zákonný zástupce.
+Týká se to mikrofonu (sekce 3), anonymní statistiky a posílání vět, kterým obsluha
+nerozuměla (sekce 2). Statistiku a posílání vět nech vypnuté, dokud s nimi zákonný
+zástupce nesouhlasí; obojí jde kdykoli vypnout v **Nastavení → Soukromí a data**.
 
 ## 12. Zabezpečení
 
