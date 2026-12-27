@@ -7,6 +7,7 @@ layout: default
 **Účinné od:** 16. 12. 2026, oddíl 11: aplikace je určena všem od 13 let (předchozí verze 1. 12. 2026)
 **Provozovatel (správce údajů):** Marcel Kulišťák
 **Kontakt:** italiano.vibe.app@gmail.com
+**English:** <https://kulistakmarcel.github.io/italiano-privacy/en/>
 
 ---
 
