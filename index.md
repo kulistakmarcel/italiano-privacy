@@ -4,8 +4,8 @@ layout: default
 
 # Zásady ochrany osobních údajů — Italiano
 
-**Účinné od:** 16. 12. 2026, oddíl 11: aplikace je určena všem od 13 let (předchozí verze 1. 12. 2026)
-**Provozovatel (správce údajů):** Marcel Kulišťák
+**Účinné od:** 29. 12. 2026, nově plán zdarma s reklamami, placený plán a věk (předchozí verze 16. 12. 2026)
+**Provozovatel (správce údajů):** Marcel Kulišťák, IČO 24582026
 **Kontakt:** italiano.vibe.app@gmail.com
 **English:** <https://kulistakmarcel.github.io/italiano-privacy/en/>
 
@@ -13,13 +13,17 @@ layout: default
 
 ## 1. Úvod
 
-Tyto zásady popisují, jaké údaje aplikace **Italiano** (dále „aplikace") zpracovává,
-proč, jak dlouho a jaká máš práva. Zpracování probíhá v souladu s Nařízením (EU)
+Tyto zásady popisují, jaké údaje aplikace **Italiano** (dále „aplikace“) zpracovává,
+proč, jak dlouho a jaká máš práva. Zpracování probíhá v souladu s nařízením (EU)
 2016/679 (GDPR).
 
-Aplikace slouží k výuce italštiny. **Nezobrazuje reklamu, nesleduje tvoje chování
-napříč aplikacemi a nepoužívá reklamní identifikátor.** Anonymní statistiku
-používání posílá jen tehdy, když ji sám povolíš (sekce 2).
+Aplikace slouží k výuce italštiny. Verze z obchodů má plán zdarma
+s reklamami a placený plán bez nich (sekce 2a). Reklama se nikdy nespustí sama:
+přehraje se jen tehdy, když si ji sám vybereš, abys mohl ten den pokračovat.
+**Přizpůsobené reklamy může vidět jen dospělý.** Kde to zákon vyžaduje, jen když
+s nimi souhlasí. Testovací verze reklamy ani
+plány nemají. Anonymní statistiku používání posílá aplikace jen tehdy, když ji sám
+povolíš (sekce 2).
 
 ## 2. Jaké údaje zpracováváme
 
@@ -30,8 +34,12 @@ používání posílá jen tehdy, když ji sám povolíš (sekce 2).
 - **Nastavení aplikace** — automatické čtení, tempo čtení, režim rozpoznávání řeči
   (online / jen z telefonu), jazyk rozhraní a rod, ve kterém tě aplikace oslovuje
   (mužský, ženský, nebo neutrální — volba je na tobě).
+- **Měsíc a rok narození (nepovinné, jen verze z obchodů)** — aplikace se na ně zeptá
+  po založení profilu a otázku můžeš přeskočit. Podle věku nastaví reklamy a ochranu
+  tvých údajů (sekce 2a). Údaj se ukládá k profilu a reklamní službě ho
+  nepředáváme; na den narození se neptáme. Opravit nebo smazat ho můžeš v Nastavení → Jméno.
 - **Anonymní identifikátor** — aplikace se k cloudu přihlašuje anonymně (Firebase
-  Anonymous Auth). Tento identifikátor je náhodný a dokud se nepřihlásíš účtem
+  Anonymous Auth). Tento identifikátor je náhodný, a dokud se nepřihlásíš účtem
   (další bod), **není** navázán na e-mail, telefonní číslo ani jméno.
 - **Účet Google nebo Apple (jen když se přihlásíš)** — přihlášení je dobrovolné
   (Nastavení → Účet) a slouží k tomu, abys měl postup i v jiném telefonu. Tvůj
@@ -54,16 +62,17 @@ používání posílá jen tehdy, když ji sám povolíš (sekce 2).
   výhradně k tomu, aby se k datům nedostal někdo, kdo nepoužívá naši aplikaci.
 - **Anonymní statistika používání (jen se souhlasem)** — když ji povolíš (okno při
   spuštění nebo Nastavení → Soukromí a data), aplikace posílá do **Google Analytics
-  for Firebase** počty událostí: dokončená lekce Slovní zásoby, Gramatiky a školy,
-  dokončený den denního plánu, dokončené místo v Montelingua (úroveň a počet hvězd),
-  výsledek opakování slovíček (kolik slov, kolik bez chyby) a stav zásobníku.
+  for Firebase** počty událostí: dokončená lekce Slovíček, Tvorby vět a školy,
+  dokončený den denního plánu, dokončené místo v Montelingue (úroveň a počet hvězd),
+  výsledek opakování slovíček (kolik slov, kolik bez chyby) a stav Paměti.
   Neposílá se jméno profilu, odpovědi ani text, nepoužívá se reklamní identifikátor
   a údaje se nespojují s tvým profilem. Firebase k událostem přidává technické údaje
   zařízení (model, verze systému a aplikace, země odvozená z IP) a náhodný
   identifikátor instalace. Souhlas můžeš kdykoli odvolat v Nastavení.
 
-- **Věty, kterým obsluha nerozuměla (jen se souhlasem)** — když to povolíš (okno na
-  začátku prvního rozhovoru na úrovni Místní, nebo Nastavení → Soukromí a data),
+- **Věty, kterým obsluha nerozuměla (jen se souhlasem)** — obsluha jsou postavy
+  v rozhovorech, ne lidé. Když to povolíš (okno před prvním rozhovorem na úrovni Místní,
+  nebo Nastavení → Soukromí a data),
   aplikace po rozhovoru v Situacích pošle větu, které postava nerozuměla: text
   tak, jak ho rozpoznal telefon nebo jak jsi ho napsal, místo, misi, otázku
   postavy a verzi aplikace. **Neposílá se zvuk, jméno profilu ani identifikátor**
@@ -72,24 +81,65 @@ používání posílá jen tehdy, když ji sám povolíš (sekce 2).
   větám. Souhlas můžeš kdykoli odvolat v Nastavení.
 
 **E-mail zpracováváme jen u přihlášených účtů a u přístupů od organizací.**
-**Nezpracováváme** telefonní číslo, polohu, kontakty ani platební údaje.
+**Nezpracováváme** telefonní číslo, přesnou polohu ani kontakty; přibližnou polohu
+u reklam zjišťuje Google (sekce 2a). **Číslo karty ani jiné
+platební údaje nikdy nedostaneme**, platbu vyřizuje obchod (sekce 2a).
 
-*(Až aplikace zavede placené předplatné, zásady se rozšíří o údaje související
-s platbou, které zpracovává obchod Google Play / App Store.)*
+## 2a. Plán zdarma, reklamy a placený plán
+
+Tahle část platí pro verzi z Google Play a App Storu. Testovací verze reklamy ani
+plány nemají.
+
+- **Denní limity** — aplikace si počítá, kolik lekcí, zkoušek a rozhovorů máš ten
+  den hotových a kolikátý den ji používáš. Počty jsou součástí studijních dat
+  (sekce 2).
+- **Reklamy (Google AdMob)** — přehraje se jen reklama, kterou si sám pustíš. Dokud si
+  první reklamu nepustíš, aplikace se reklamní službě neozve. Od druhé reklamy dál ji
+  aplikace načte předem, když ti po vyčerpání denního limitu nabídne, jak pokračovat;
+  Google tak údaje dostane, i když ji nepustíš. Google při tom
+  zpracovává IP adresu, údaje o zařízení (model, systém, jazyk), přibližnou polohu
+  odvozenou z IP adresy, údaje o tom, co s reklamou děláš (zobrazení, klepnutí, přehrání), údaje o chodu
+  aplikace (pády, rychlost) a identifikátory včetně **reklamního identifikátoru
+  telefonu** (kód telefonu určený pro reklamy; není to telefonní číslo). Slouží k doručení reklamy, k omezení jejího opakování, k měření
+  a k ochraně proti podvodům, u dospělých i k výběru reklamy podle zájmů. Jméno
+  profilu, e-mail, měsíc a rok narození ani tvůj postup aplikace reklamní službě nepředává,
+  řekne jí jen, jestli má použít ochranu pro děti nebo pro mladistvé.
+- **Reklamy podle věku:**
+  - **18 a víc let** — reklama může být **přizpůsobená** tvým zájmům. Kde to zákon
+    vyžaduje (například v EU), jen když s tím souhlasíš.
+  - **16 a 17 let a každý, kdo věk neuvedl** — reklamy **nejsou přizpůsobené**.
+    Kde to zákon vyžaduje, zeptá se aplikace na souhlas i s nimi.
+  - **méně než 16 let** — reklamy **nejsou přizpůsobené**, mají nejpřísnější ochranu,
+    jakou Google nabízí, a reklamní identifikátor telefonu se nepředává. Na souhlas se
+    aplikace neptá, protože v části zemí by v tomhle věku neplatil.
+- **Souhlas a jeho změna** — aplikace se ptá před první reklamou. Když odmítneš, reklamu
+  si můžeš pouštět dál; není pak přizpůsobená a Google pro tebe nemusí vždycky nějakou
+  mít. Na iPhonu se dospělých
+  potom zeptá i Apple, jestli aplikaci dovolí sledování; bez toho reklamní identifikátor
+  nedostane. Souhlas změníš v Nastavení → Plán → Soukromí v reklamách (řádek je vidět jen
+  tam, kde zákon souhlas vyžaduje), dotaz Applu
+  v nastavení iPhonu (Soukromí a zabezpečení → Sledování). Na Androidu můžeš reklamní
+  identifikátor smazat v nastavení telefonu, v části Google → Reklamy.
+- **Placený plán** — předplatné kupuješ přes Google Play nebo App Store. Platbu,
+  doklad, obnovení i vrácení peněz vyřizuje obchod podle svých podmínek. Aplikace se
+  obchodu ptá jen na to, který plán máš, do kdy platí a jestli se obnovuje. Odpověď
+  si uloží **jen v telefonu**, aby plán platil i bez internetu; k nám se neposílá.
+  Plán patří k tvému účtu v obchodě, proto ho v jiném telefonu se stejným účtem
+  vrátí „Obnovit nákup“.
 
 ## 3. Mikrofon a rozpoznávání řeči
 
-Aplikace obsahuje trenažér výslovnosti a možnost odpovědět v testu hlasem.
+Aplikace obsahuje trenažér výslovnosti a možnost odpovídat hlasem.
 
-- **Mikrofon se zapíná jen tehdy, když sám podržíš tlačítko** („Vyslov" u slovíčka,
-  „Řekni to" v testu). Nikdy neposlouchá na pozadí.
+- **Mikrofon se zapíná jen tehdy, když sám podržíš tlačítko** („Vyslov“ u slovíčka,
+  „Řekni to“ ve zkoušce nebo v rozhovoru). Nikdy neposlouchá na pozadí.
 - Nahrávka se předá **systémové službě rozpoznávání řeči** tvého telefonu — na
   Androidu Google, na iPhonu Apple. Ta ji převede na text a aplikace pracuje už jen
   s tím textem.
 - **Aplikace nahrávku neukládá, neodesílá na naše servery ani ji nikam nekopíruje.**
   Žádné servery pro zvuk neprovozujeme.
-- V nastavení **Nastavení → Mluvení → Rozpoznávání → „Jen z telefonu"** zpracování
-  probíhá výhradně v zařízení a zvuk ho neopouští. Vyžaduje to stažený jazykový
+- Když v **Nastavení → Zvuk a mluvení → Rozpoznávání** zvolíš **„Jen z telefonu“**,
+  zpracování probíhá výhradně v zařízení a zvuk ho neopouští. Vyžaduje to stažený jazykový
   balík italštiny, který se stahuje v nastavení telefonu.
 
 **Odvolání souhlasu.** Použití mikrofonu stojí na tvém souhlasu a ten můžeš
@@ -112,6 +162,10 @@ Google — <https://policies.google.com/privacy>, Apple — <https://www.apple.c
 | Věty, kterým obsluha nerozuměla | abychom postavy v Situacích naučili rozumět víc větám | **čl. 6 odst. 1 písm. a)** — souhlas (okno před prvním rozhovorem na úrovni Místní, odvolání v Nastavení) |
 | Přihlášení účtem Google nebo Apple | abys měl postup i v jiném telefonu a po výměně telefonu si ho načetl | **čl. 6 odst. 1 písm. b)** — plnění smlouvy (služba, o kterou žádáš tím, že se přihlásíš) |
 | Záznam přístupu od organizace | abychom ti mohli přidělit přístup, o který jsi požádal přes svou školu nebo kurz | **čl. 6 odst. 1 písm. b)** — plnění smlouvy (přístup, o který žádáš nahlášením e-mailu své organizaci) |
+| Zobrazení reklamy v plánu zdarma | aby verze zdarma mohla existovat a abys mohl pokračovat i po vyčerpání denního limitu | **čl. 6 odst. 1 písm. a)** — souhlas tam, kde ho zákon vyžaduje (okno před první reklamou); jinak **písm. f)** — oprávněný zájem na financování verze zdarma |
+| Výběr reklamy podle zájmů (jen dospělí) | aby reklama dávala větší smysl a verze zdarma se uživila | **čl. 6 odst. 1 písm. a)** — souhlas (okno před první reklamou, na iPhonu i dotaz Applu) |
+| Měsíc a rok narození | abychom mladistvým neukazovali přizpůsobené reklamy a neptali se na souhlas toho, kdo ho dát nemůže | **čl. 6 odst. 1 písm. f)** — oprávněný zájem na ochraně dětí a mladistvých; údaj je nepovinný |
+| Denní limity a záznam o placeném plánu | abychom ti poskytli to, co k tvému plánu patří | **čl. 6 odst. 1 písm. b)** — plnění smlouvy |
 
 ## 5. Kde jsou údaje uložené
 
@@ -136,16 +190,20 @@ Google — <https://policies.google.com/privacy>, Apple — <https://www.apple.c
   a předají aplikaci údaje uvedené v sekci 2. Apple: <https://www.apple.com/legal/privacy/>
 - **Google, resp. Apple (rozpoznávání řeči)** — podle platformy a tvého nastavení;
   viz sekce 3.
+- **Google (AdMob)** — zobrazení reklam v plánu zdarma, jen ve verzi z obchodů;
+  viz sekce 2a. <https://policies.google.com/technologies/ads>
+- **Google Play, resp. App Store (nákupy)** — prodej a správa předplatného.
 
-Tyto subjekty vystupují jako **zpracovatelé** a údaje zpracovávají na základě svých
-smluvních podmínek.
+Není-li uvedeno jinak, vystupují tyto subjekty jako **zpracovatelé** a údaje
+zpracovávají na základě svých smluvních podmínek. U reklam a nákupů vystupují Google
+a Apple jako **samostatní správci** podle vlastních zásad.
 
 Písma použitá v aplikaci jsou její součástí a **nestahují se odnikud** — aplikace
-kvůli vzhledu nikam nevolá.
+se kvůli nim nikam nepřipojuje.
 
 ## 7. Předávání údajů mimo EU
 
-**Studijní data** (jméno profilu, postup, nastavení) jsou uložena v databázi
+**Studijní data** (jméno profilu, postup, nastavení, měsíc a rok narození) jsou uložena v databázi
 Cloud Firestore v **Evropské unii** a při běžném provozu EU neopouštějí.
 
 K předání do **Spojených států** ale dochází u těchto částí služby:
@@ -160,8 +218,10 @@ K předání do **Spojených států** ale dochází u těchto částí služby:
 - **Google Analytics for Firebase** — anonymní statistika používání, jen pokud jsi
   ji povolil.
 - **Rozpoznávání řeči v online režimu** — nahrávku zpracovává Google nebo Apple
-  podle jejich vlastní infrastruktury. Přepnutím na „Jen z telefonu"
-  (Nastavení → Mluvení) tomuto předání zcela zabráníš.
+  na své vlastní infrastruktuře. Přepnutím na „Jen z telefonu“
+  (Nastavení → Zvuk a mluvení) tomuto předání zcela zabráníš.
+- **Google AdMob** — údaje zpracovávané při zobrazení reklamy (sekce 2a), jen ve
+  verzi z obchodů.
 
 **Záruky pro předání (čl. 46 GDPR).** Příjemcem je společnost Google LLC, která je
 certifikována v rámci **EU-U.S. Data Privacy Framework** (rámec, pro který Evropská
@@ -191,20 +251,25 @@ organizace. Smažeme ho, když tě organizace ze svého seznamu vyřadí, nejpoz
 v aplikaci se tenhle záznam nesmaže (patří k seznamu organizace); napiš nám
 a smažeme ho.
 
-**Smazání v aplikaci:** záložka **Profil → „Smazat účet a data"**, u přihlášených
-také **Profil → Nastavení → Účet → „Smazat účet a data"**. Nevratně se odstraní
+**Výjimka — záznam o placeném plánu:** je jen v telefonu a zmizí s koncem plánu,
+smazáním dat nebo odinstalováním. Zaplacený plán tím neztratíš, vrátí ho „Obnovit nákup“.
+Doklady o nákupu vede obchod. **Smazáním účtu se
+předplatné neruší;** zruš ho v obchodě.
+
+**Smazání v aplikaci:** záložka **Profil → „Smazat účet a data“**, u přihlášených
+také **Nastavení → Účet → „Smazat účet a data“**. Nevratně se odstraní
 lokální data, dokument s tvým postupem v cloudové databázi, záloha postupu
 z přihlášení i účet (anonymní nebo účet Google či Apple). U přihlášeného účtu tě
 aplikace před smazáním požádá o nové přihlášení, aby účet nesmazal nikdo jiný,
-a u účtu Apple zruší i propojení aplikace s tvým Apple ID. Data se mažou jako
+a u účtu Apple zruší i propojení aplikace s tvým Apple ID. Data v cloudu se mažou jako
 první — kdyby se to nepodařilo, aplikace to oznámí a nic nesmaže ani lokálně, aby
-nevznikl stav „lokálně smazáno, v cloudu zůstalo".
+nevznikl stav „lokálně smazáno, v cloudu zůstalo“.
 
-**Odhlášení** (Nastavení → Účet → „Odhlásit se") účet ani postup nemaže; postup
+**Odhlášení** (Nastavení → Účet → „Odhlásit se“) účet ani postup nemaže; postup
 zůstane uložený u účtu a po novém přihlášení se načte.
 
 **Pozor:** samotné odinstalování aplikace cloudová data nesmaže. Pokud chceš mít
-jistotu, použij nejdřív „Smazat účet a data".
+jistotu, použij nejdřív „Smazat účet a data“.
 
 **Smazání na žádost:** pokud už aplikaci nemáš nainstalovanou nebo se ti mazání
 nepodařilo, napiš na **italiano.vibe.app@gmail.com** a data smažeme. Vyřídíme to
@@ -218,30 +283,39 @@ Máš právo na:
 
 - **přístup** ke svým údajům,
 - **opravu** nepřesných údajů,
-- **výmaz** („právo být zapomenut") — přímo v aplikaci přes „Smazat účet a data",
+- **výmaz** („právo být zapomenut“) — přímo v aplikaci přes „Smazat účet a data“,
 - **omezení** zpracování a **námitku** proti němu,
 - **přenositelnost** údajů,
-- **odvolání souhlasu** u zpracování hlasu (viz sekce 3) a u anonymní statistiky
-  (Nastavení → Soukromí a data).
+- **odvolání souhlasu** u zpracování hlasu (viz sekce 3), u anonymní statistiky
+  (Nastavení → Soukromí a data) a u reklam (Nastavení → Plán → Soukromí v reklamách;
+  na iPhonu i Nastavení telefonu → Soukromí a zabezpečení → Sledování).
 
 Pro uplatnění práv nebo dotazy nás kontaktuj na e-mailu uvedeném v sekci 14. Máš
-také právo podat stížnost u **Úřadu pro ochranu osobních údajů** (<https://uoou.gov.cz>).
+také právo podat stížnost u **Úřadu pro ochranu osobních údajů** (<https://uoou.gov.cz>)
+nebo u úřadu pro ochranu údajů ve své zemi.
 
 ## 10. Automatizované rozhodování
 
 Aplikace **neprovádí automatizované rozhodování ani profilování** ve smyslu
-čl. 22 GDPR. Vyhodnocení odpovědí a doporučení, co procvičovat, slouží výhradně
-k výuce a nemá pro tebe žádné právní ani obdobně významné účinky.
+čl. 22 GDPR. Přizpůsobené reklamy dospělým vybírá Google (sekce 2a). Vyhodnocení odpovědí a doporučení, co procvičovat, slouží výhradně
+k výuce a nemají pro tebe žádné právní ani obdobně významné účinky.
 
 ## 11. Děti a mladiství
 
-Aplikace je určena **všem od 13 let**. Podle českého adaptačního zákona ke GDPR
-(zákon č. 110/2019 Sb.) může dítě samo udělit souhlas se zpracováním svých údajů
-**až od 15 let**. U mladších dává souhlas rodič nebo jiný zákonný zástupce.
+Aplikace je určena **všem od 13 let**. Souhlas se zpracováním svých údajů může dítě
+dát samo až od věku, který určuje zákon jeho země: v Česku **od 15 let** (zákon
+č. 110/2019 Sb.), jinde se věk liší (v zemích EU je to 13 až 16 let). Za mladší dává
+souhlas rodič nebo jiný zákonný zástupce.
 
 Týká se to mikrofonu (sekce 3), anonymní statistiky a posílání vět, kterým obsluha
 nerozuměla (sekce 2). Statistiku a posílání vět nech vypnuté, dokud s nimi zákonný
 zástupce nesouhlasí; obojí jde kdykoli vypnout v **Nastavení → Soukromí a data**.
+
+**Reklamy v plánu zdarma nejsou nikomu do 18 let přizpůsobené** a u mladších 16 let se
+nepředává ani reklamní identifikátor telefonu (sekce 2a). Aplikace to pozná podle měsíce
+a roku narození; kdo je neuvede, má pravidla jako v 16 a 17 letech. Nejpřísnější ochranu
+dostane dítě jen s vyplněným věkem. Placený plán kupuje ten, komu patří účet v obchodě; u nezletilých o nákupu rozhoduje zákonný
+zástupce podle nastavení obchodu.
 
 ## 12. Zabezpečení
 
